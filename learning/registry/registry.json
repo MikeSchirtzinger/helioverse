@@ -15,8 +15,8 @@
   "models": [],
   "last_run": {
     "schema_version": "helioverse.training-run.v1",
-    "run_at": "2026-11-23T07:24:20.463Z",
-    "ledger_revision": "324ab3a1fd78d291",
+    "run_at": "2026-11-30T07:27:00.173Z",
+    "ledger_revision": "2d7b223dd9a532cf",
     "gate": {
       "arrival": 29,
       "kp": 8,
