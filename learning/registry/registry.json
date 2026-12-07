@@ -15,10 +15,10 @@
   "models": [],
   "last_run": {
     "schema_version": "helioverse.training-run.v1",
-    "run_at": "2026-11-30T07:27:00.173Z",
-    "ledger_revision": "2d7b223dd9a532cf",
+    "run_at": "2026-12-07T07:26:39.389Z",
+    "ledger_revision": "85e23e4c703c4760",
     "gate": {
-      "arrival": 29,
+      "arrival": 31,
       "kp": 8,
       "required": 10,
       "ready": false
